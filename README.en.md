@@ -12,6 +12,7 @@ Work by the Zcash Brasil design team (Iogy and Mine): event art, swag, stickers,
 | [brindes/](brindes/README.md) | print-ready files: t-shirt designs and chat stickers, with terms of use |
 | [merch/](merch/) | Ledger (published campaigns and mockup) and the "Wear Privacy" store (t-shirts, mug, store banners) |
 | [relatorios/](relatorios/CATALOGO.csv) | everything in the monthly design reports: 2023 and 2024 (milestone reports on the forum, 409 pieces) and May 2025 to November 2026 ("Design" issues, 639 pieces). One folder per piece, and `CATALOGO.csv` with the post and report link for each one |
+| [proposta-2027/](proposta-2027/README.en.md) | the 2027 design plan, annex to the Zcash Brazil 2027 grant application (ZCG #630), in Portuguese and English |
 | [CUSTOS.md](CUSTOS.md) | design tool costs in 2026, as approved in ZCG proposal #155 (in Portuguese) |
 | [CONTEXTO-DIA-A-DIA.md](CONTEXTO-DIA-A-DIA.md) | report numbers and month-to-month rules (in Portuguese) |
 

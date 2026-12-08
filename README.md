@@ -12,6 +12,7 @@ Trabalhos do time de design da Zcash Brasil (Iogy e Mine): artes de eventos, bri
 | [brindes/](brindes/README.md) | arquivos para imprimir: estampas de camiseta e figurinhas, com termos de uso |
 | [merch/](merch/) | ledger (campanhas e mockup publicados) e loja "Wear Privacy" (camisetas, caneca, banners da loja) |
 | [relatorios/](relatorios/CATALOGO.csv) | tudo que saiu nos relatórios mensais de design: 2023 e 2024 (relatórios de marco no fórum, 409 peças) e maio/2025 a novembro/2026 (issues "Design", 639 peças). Uma pasta por peça e o `CATALOGO.csv` com o link do post e do relatório de cada uma |
+| [proposta-2027/](proposta-2027/README.md) | plano de design para 2027, anexo da proposta Zcash Brazil 2027 (ZCG #630), em português e inglês |
 | [CUSTOS.md](CUSTOS.md) | custos das ferramentas de design em 2026 (proposta ZCG #155) |
 | [CONTEXTO-DIA-A-DIA.md](CONTEXTO-DIA-A-DIA.md) | números dos relatórios e regras para o mês a mês |
 
