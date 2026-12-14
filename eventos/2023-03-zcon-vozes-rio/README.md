@@ -21,8 +21,11 @@ Primeira Zcon Vozes no Brasil, produzida e patrocinada pela Zcash Foundation, co
 | Banner de boas-vindas | impressão | [fev/2023](https://forum.zcashcommunity.com/t/zcash-brazil-2023-proposal/43499/26) | — | `impressao/banner-de-boas-vindas/` |
 | Cartões de leitura | impressão | [mar/2023](https://forum.zcashcommunity.com/t/zcash-brazil-2023-proposal/43499/27) | — | `impressao/cartoes-de-leitura/` |
 | Planta do evento (móveis, banners e totens no museu) | impressão | [mar/2023](https://forum.zcashcommunity.com/t/zcash-brazil-2023-proposal/43499/27) | — | `impressao/planta-do-evento/` |
+| Ambientação do foyer | impressão | — | — | `impressao/ambientacao-foyer/` |
 | Banner Privacy is normal | impressão | [mar/2023](https://forum.zcashcommunity.com/t/zcash-brazil-2023-proposal/43499/27) | — | `impressao/banner-privacy-is-normal/` |
 | Totens de atualizações da Zcash | impressão | [mar/2023](https://forum.zcashcommunity.com/t/zcash-brazil-2023-proposal/43499/27) | — | `impressao/totens-zcash-updates/` |
 | Kit da Zcon Vozes sorteado no Discord | impressão | [mar/2023](https://forum.zcashcommunity.com/t/zcash-brazil-2023-proposal/43499/27) | [X](https://twitter.com/zcashbrazil/status/1633852822339870723) | `impressao/kit-sorteado/` |
+
+Os editáveis (`_editavel.ai`, `_editavel.psd`) e os arquivos de gráfica (`_impressao.pdf`) de logo, card de palestrante, crachás e cordões, adesivos, ecobag, banners do palco (com o mockup do auditório), cartões de leitura, planta, totens e ambientação estão em cada pasta, ao lado das imagens. O POAP da transmissão é o `divulgacao/poap/03.gif`.
 
 O arquivo de gráfica da camiseta está em [`brindes/camisetas/2023-zcon-brasil/`](../../brindes/camisetas/2023-zcon-brasil/).
