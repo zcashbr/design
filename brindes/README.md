@@ -10,8 +10,11 @@ Arquivos prontos para levar à gráfica: camisetas, adesivos e figurinhas da com
 |---|---|---|
 | `camisetas/2023-websummit/` | estampas "Since 2016" e "Privacy is normal" (WebSummit 2023) | `since-2016_impressao.pdf`, `privacy-is-normal_impressao.pdf` |
 | `camisetas/2023-zcon-brasil/` | camisa Brasil da Zcon | `camisa-brasil_impressao.pdf` |
-| `figurinhas-2022/` | 6 figurinhas para WhatsApp, Telegram e Discord | PNG de até 1080 x 1080 (`funny` e `privacidade` têm fundo; as outras são transparentes) |
+| `camisetas/2022/` | camiseta de 2022 | `camisa_editavel.psd` |
+| `figurinhas-2022/` | 7 figurinhas para WhatsApp, Telegram e Discord, e 2 adesivos impressos | PNG de até 1080 x 1080 (`funny` e `privacidade` têm fundo; as outras são transparentes); `rocket_impressao.pdf`, `zcash-holografico_impressao.pdf` |
+| `oculos-2024/` | óculos "Privacy is normal" | `oculos_impressao.pdf` |
 | `adesivos/` | cartelas de adesivo A5 e A6 (Blockchain.RIO 2026) | no repositório da Mine: [Minevg/art-for-download](https://github.com/Minevg/art-for-download/tree/main/images) |
+| `adesivos/2024/` | cartela A5 de fundo preto | `cartela-adesivos-fundo-preto-a5_editavel.ai` |
 
 ## Como imprimir
 
